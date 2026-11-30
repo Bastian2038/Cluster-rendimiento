@@ -19,8 +19,11 @@ La matriz de rendimiento de SFT cerró el mismo día en **45 min 55 s**, con las
 
 ## Entregas pendientes
 
+La redacción del informe definitivo puede empezar con los resultados ya cerrados de inventario, MPI/NCCL, inferencia, serving y SFT. Para completar sus conclusiones falta incorporar el cierre de 70B y contrastarlo con esas campañas. Si sigue pendiente el mapa físico del switch, se puede consignar como limitación de la atribución causal.
+
 | Prioridad | Trabajo y dependencia | Evidencia de cierre |
 | --- | --- | --- |
-| Integrar los resultados | Reunir los cierres disponibles de inventario, comunicación, inferencia, serving y entrenamiento. | Informe que identifique con qué cargas convienen cuatro nodos, cuándo bastan dos y qué admite Pegasus solo. Cada conclusión indicará su commit, campaña, variabilidad y confusores. [Índice de resultados](resultados/README.md). |
+| Inferencia offline de Llama 3.1 70B | Calificar cuatro nodos y Pegasus + Octopus en BF16. Medir si la brecha relativa entre ellos se reduce con 1, 4 y 8 secuencias simultáneas. Para Pegasus solo, documentar la cota de memoria y sus alternativas. | **Informe parcial de campaña**, sustentado en el piloto y en los bloques válidos de 70B. [Protocolo y estado](inferencia-offline-70b.md). |
+| Integrar el informe definitivo | Reunir el inventario, las pruebas de comunicación MPI/NCCL, las campañas de inferencia 4/2 y 4/2/1 de Qwen y Llama, el diagnóstico de concurrencia, la capacidad de serving, el piloto y la matriz de SFT completo y el cierre de inferencia offline de Llama 3.1 70B. | Informe que identifique con qué cargas convienen cuatro nodos, cuándo bastan dos y qué admite Pegasus solo. Cada conclusión indicará su commit, campaña, variabilidad y confusores. [Índice de resultados](resultados/README.md). |
 | En paralelo. Corroborar el mapa físico | Contrastar anuncios LLDP con la tabla MAC, los puertos del MikroTik y las etiquetas de cableado junto a quien administra la red. | Tabla nodo–interfaz–puerto–cable con fuente y grado de certeza por correspondencia. [Puertos anunciados y observaciones](cluster-cuatro-nodos.md#red-y-switch-observados). |
 | Opcional. Refinar capacidad de serving | Si se requiere distinguir cuatro de dos nodos, probar tasas intermedias y ventanas más largas con una nueva autorización. | Fronteras con mayor resolución y evidencia sobre estabilidad de pendientes. [Intervalos observados](capacidad-serving.md#cierre-del-22-de-noviembre-de-2026). |

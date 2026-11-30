@@ -157,7 +157,8 @@ def model_path(model):
 
 def used_ports(config):
     runtime = config['runtime']
-    return [runtime[k] for k in ('api_port','ray_port','ray_node_manager_port','ray_object_manager_port')] + list(
+    api = [runtime['api_port']] if 'api_port' in runtime else []
+    return api + [runtime[k] for k in ('ray_port','ray_node_manager_port','ray_object_manager_port')] + list(
         range(runtime['ray_worker_port_min'], runtime['ray_worker_port_max']+1))
 
 
@@ -168,12 +169,15 @@ def probe_command(node, config, *, container_probe=False):
     return ["python3", "-c", "import sys; exec(sys.stdin.read())", json.dumps(request, separators=(',', ':'))]
 
 
-def preflight(cluster_config, config, *, container_probe=False):
+def preflight(cluster_config, config, *, container_probe=False, node_timeout_seconds=90):
+    if (type(node_timeout_seconds) not in (int, float)
+            or not 0 < node_timeout_seconds <= 90):
+        raise ValueError('el plazo por nodo debe ser positivo y no superar 90 segundos')
     started_at=datetime.now(timezone.utc).isoformat()
     def one(node):
         try:
             result = remote(node, probe_command(node, config, container_probe=container_probe),
-                            stdin=PROBE_SOURCE, timeout=90)
+                            stdin=PROBE_SOURCE, timeout=node_timeout_seconds)
             if result['returncode'] != 0:
                 return {"node_id":node['node_id'], "probe_error":result}
             return json.loads(result['stdout'].splitlines()[-1])

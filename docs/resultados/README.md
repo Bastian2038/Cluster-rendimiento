@@ -1,5 +1,7 @@
 # Índice de resultados de rendimiento
 
+La campaña de inferencia offline de Llama 3.1 70B cuenta con protocolo de preparación y medición. Su futuro **Informe de campaña de inferencia offline de Llama 3.1 70B** será una entrega parcial. El informe definitivo integrará el inventario, las pruebas NCCL, las campañas de inferencia y serving de Qwen y Llama, el SFT completo y los resultados que se acrediten para 70B. [Protocolo de 70B](../inferencia-offline-70b.md) y [entregas del estudio](../hoja-de-ruta.md#entregas-pendientes).
+
 ### Matriz de SFT completo de Llama
 
 El **23 de noviembre de 2026 (UTC)**, la campaña `20261123T145848.085415Z-0ea5e3a5` cerró **COMPLETE** con **9 corridas** en tres bloques 4 → 2 → 1, sin OOM, fallos ni trabajos pendientes y con retirada de los contenedores propios verificada en los cuatro nodos. Comenzó a las **14:58:47,805228 UTC** y publicó el cierre a las **15:44:42,982672 UTC**. La duración real fue **2.755,177 s**, dentro del límite de 5.400 s. Partió del commit `5ac1085854bd1552087b803e6e9ff80b9537af1d`, con árbol limpio, y del piloto v2 `20261123T124235.848078Z-2b3e57de`. [Cierre del piloto v2](sft-piloto-20261123T124235.848078Z-2b3e57de.md).
