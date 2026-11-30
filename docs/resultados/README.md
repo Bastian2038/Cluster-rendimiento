@@ -1,6 +1,10 @@
 # Índice de resultados de rendimiento
 
-La campaña de inferencia offline de Llama 3.1 70B cuenta con protocolo de preparación y medición. Su futuro **Informe de campaña de inferencia offline de Llama 3.1 70B** será una entrega parcial. El informe definitivo integrará el inventario, las pruebas NCCL, las campañas de inferencia y serving de Qwen y Llama, el SFT completo y los resultados que se acrediten para 70B. [Protocolo de 70B](../inferencia-offline-70b.md) y [entregas del estudio](../hoja-de-ruta.md#entregas-pendientes).
+### Piloto de inferencia offline de Llama 3.1 70B
+
+El 30 de noviembre de 2026, el piloto BF16 calificó cuatro nodos y Pegasus + Octopus en **1 h 29 min 4 s**. Las **12 celdas** completaron 96 secuencias de calentamiento y 192 medidas. Los seis participantes de las dos corridas acreditaron el transporte RoCE por f0 y se confirmó su retirada. La proyección para los tres bloques de la matriz es de **8 h 24 min 57 s**, con la reserva de cierre incluida. [Informe del piloto](piloto-offline-70b-20261130T191402.986486Z-01fba700.md) y [datos verificados](piloto-offline-70b-20261130T191402.986486Z-01fba700.json).
+
+El informe de 70B es una entrega parcial. El informe definitivo integrará el inventario, las pruebas MPI/NCCL, la inferencia y el serving de Qwen y Llama, el diagnóstico de concurrencia, el SFT completo y la última inferencia de 70B. [Protocolo de 70B](../inferencia-offline-70b.md) y [hoja de ruta](../hoja-de-ruta.md#entregas-pendientes).
 
 ### Matriz de SFT completo de Llama
 

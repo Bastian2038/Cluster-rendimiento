@@ -6,6 +6,8 @@ El piloto v2 de SFT de Llama calificó los grupos de cuatro, dos y un nodo el 23
 
 La matriz de rendimiento de SFT cerró el mismo día en **45 min 55 s**, con las nueve corridas y los tres pares comparables en cada bloque. [Cierre de la matriz](resultados/sft-matriz-20261123T145848.085415Z-0ea5e3a5.md).
 
+El piloto del 30 de noviembre calificó la inferencia offline de Llama 3.1 70B en BF16 en cuatro y dos nodos. Las 12 celdas se completaron en **1 h 29 min 4 s**. La pregunta sobre la brecha al subir la concurrencia se responderá con los tres bloques de 32 secuencias medidas por celda. [Cierre del piloto 70B](resultados/piloto-offline-70b-20261130T191402.986486Z-01fba700.md).
+
 ## Evidencia que ya se puede usar
 
 | Pregunta | Estado y evidencia |
@@ -23,7 +25,7 @@ La redacción del informe definitivo puede empezar con los resultados ya cerrado
 
 | Prioridad | Trabajo y dependencia | Evidencia de cierre |
 | --- | --- | --- |
-| Inferencia offline de Llama 3.1 70B | Calificar cuatro nodos y Pegasus + Octopus en BF16. Medir si la brecha relativa entre ellos se reduce con 1, 4 y 8 secuencias simultáneas. Para Pegasus solo, documentar la cota de memoria y sus alternativas. | **Informe parcial de campaña**, sustentado en el piloto y en los bloques válidos de 70B. [Protocolo y estado](inferencia-offline-70b.md). |
+| Inferencia offline de Llama 3.1 70B | Completar la matriz BF16 entre los dos grupos calificados. Comparar por longitud si la brecha de tiempo entre cuatro y dos nodos disminuye al pasar de 1 a 8 secuencias simultáneas, y cómo cambia en la concurrencia intermedia de 4. Para Pegasus solo se dispone de la cota de memoria. | **Informe parcial de campaña** con los contrastes de los tres bloques, el ganador por celda y la variabilidad. [Protocolo y estado](inferencia-offline-70b.md). |
 | Integrar el informe definitivo | Reunir el inventario, las pruebas de comunicación MPI/NCCL, las campañas de inferencia 4/2 y 4/2/1 de Qwen y Llama, el diagnóstico de concurrencia, la capacidad de serving, el piloto y la matriz de SFT completo y el cierre de inferencia offline de Llama 3.1 70B. | Informe que identifique con qué cargas convienen cuatro nodos, cuándo bastan dos y qué admite Pegasus solo. Cada conclusión indicará su commit, campaña, variabilidad y confusores. [Índice de resultados](resultados/README.md). |
 | En paralelo. Corroborar el mapa físico | Contrastar anuncios LLDP con la tabla MAC, los puertos del MikroTik y las etiquetas de cableado junto a quien administra la red. | Tabla nodo–interfaz–puerto–cable con fuente y grado de certeza por correspondencia. [Puertos anunciados y observaciones](cluster-cuatro-nodos.md#red-y-switch-observados). |
 | Opcional. Refinar capacidad de serving | Si se requiere distinguir cuatro de dos nodos, probar tasas intermedias y ventanas más largas con una nueva autorización. | Fronteras con mayor resolución y evidencia sobre estabilidad de pendientes. [Intervalos observados](capacidad-serving.md#cierre-del-22-de-noviembre-de-2026). |
