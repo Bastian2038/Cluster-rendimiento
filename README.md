@@ -12,6 +12,8 @@ El piloto v2 de SFT completo de Llama-3.1-8B-Instruct cerró el 23 de noviembre 
 
 La matriz de SFT de ese día completó nueve corridas. **Pegasus + Octopus fueron los más rápidos en los tres bloques** con cuatro ejemplos por paso global. Para los mismos 40.960 tokens procesados, la mediana fue de **135,35 s en dos nodos**, 177,00 s en Pegasus solo y 337,71 s en cuatro nodos. Cuatro nodos tuvieron el menor pico de memoria asignada por GPU, 20,85 GiB. [Mediciones y comparaciones pareadas](docs/resultados/sft-matriz-20261123T145848.085415Z-0ea5e3a5.md), [protocolo SFT](docs/sft-completo.md) y [hoja de ruta](docs/hoja-de-ruta.md).
 
+El 1 de diciembre cerró la inferencia offline de **Llama 3.1 70B en BF16**. Cuatro nodos terminaron antes que Pegasus + Octopus en los 18 pares. En los tres bloques, su ventaja se redujo al pasar de 1 a 4 y a 8 secuencias simultáneas, tanto con entradas de 512 tokens como de 2048. En Pegasus solo, los pesos BF16 superan la memoria unificada disponible. [Informe parcial de 70B](docs/resultados/inferencia-offline-70b-20261130-analisis.md) y [evidencia para el informe definitivo](docs/hoja-de-ruta.md).
+
 La [sesión NCCL con el filtro f0](docs/resultados/nccl-20261106-f0-analysis.md)
 completó las 31 pruebas NCCL en orden 4 → 2 → 1, con 666 filas válidas, cero
 errores en las comprobaciones soportadas y RoCE verificado en todos los

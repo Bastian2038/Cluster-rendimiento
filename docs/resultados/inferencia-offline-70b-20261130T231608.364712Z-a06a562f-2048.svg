@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="385" viewBox="0 0 900 385" role="img" aria-labelledby="title">
+<title id="title">Llama 3.1 70B BF16 · entrada de 2048 tokens</title>
+<rect width="100%" height="100%" fill="white"/>
+<g fill="#20262e" font-family="sans-serif" font-size="13">
+<text x="450" y="28" text-anchor="middle" font-size="19" font-weight="bold">Llama 3.1 70B BF16 · entrada de 2048 tokens</text>
+<text x="80" y="56" font-weight="bold">Brecha G (%)</text>
+<path d="M 80 293.00 H 410" stroke="#dce1e5"/>
+<text x="72" y="297.00" text-anchor="end">0</text>
+<path d="M 80 238.75 H 410" stroke="#dce1e5"/>
+<text x="72" y="242.75" text-anchor="end">20.3</text>
+<path d="M 80 184.50 H 410" stroke="#dce1e5"/>
+<text x="72" y="188.50" text-anchor="end">40.7</text>
+<path d="M 80 130.25 H 410" stroke="#dce1e5"/>
+<text x="72" y="134.25" text-anchor="end">61</text>
+<path d="M 80 76.00 H 410" stroke="#dce1e5"/>
+<text x="72" y="80.00" text-anchor="end">81.4</text>
+<path d="M 80 293.00 H 410" stroke="#606873" stroke-dasharray="4 4"/>
+<text x="110.00" y="314" text-anchor="middle">1</text>
+<text x="245.00" y="314" text-anchor="middle">4</text>
+<text x="380.00" y="314" text-anchor="middle">8</text>
+<text x="245.0" y="334" text-anchor="middle">Concurrencia</text>
+<path d="M 106.00 99.25 L 241.00 163.61" stroke="#2166ac"/>
+<path d="M 241.00 163.61 L 376.00 225.93" stroke="#2166ac"/>
+<circle cx="106.00" cy="99.25" r="4" fill="#2166ac"><title>Bloque 1 · C1 · 72.663</title></circle>
+<circle cx="241.00" cy="163.61" r="4" fill="#2166ac"><title>Bloque 1 · C4 · 48.5275</title></circle>
+<circle cx="376.00" cy="225.93" r="4" fill="#2166ac"><title>Bloque 1 · C8 · 25.1552</title></circle>
+<path d="M 110.00 119.69 L 245.00 204.11" stroke="#a04b0e"/>
+<path d="M 245.00 204.11 L 380.00 258.77" stroke="#a04b0e"/>
+<circle cx="110.00" cy="119.69" r="4" fill="#a04b0e"><title>Bloque 2 · C1 · 64.9987</title></circle>
+<circle cx="245.00" cy="204.11" r="4" fill="#a04b0e"><title>Bloque 2 · C4 · 33.3355</title></circle>
+<circle cx="380.00" cy="258.77" r="4" fill="#a04b0e"><title>Bloque 2 · C8 · 12.8364</title></circle>
+<path d="M 114.00 117.87 L 249.00 192.90" stroke="#1b7769"/>
+<path d="M 249.00 192.90 L 384.00 250.11" stroke="#1b7769"/>
+<circle cx="114.00" cy="117.87" r="4" fill="#1b7769"><title>Bloque 3 · C1 · 65.6817</title></circle>
+<circle cx="249.00" cy="192.90" r="4" fill="#1b7769"><title>Bloque 3 · C4 · 37.5402</title></circle>
+<circle cx="384.00" cy="250.11" r="4" fill="#1b7769"><title>Bloque 3 · C8 · 16.0865</title></circle>
+<text x="510" y="56" font-weight="bold">Speedup S4/2 (T₂/T₄)</text>
+<path d="M 510 293.00 H 840" stroke="#dce1e5"/>
+<text x="502" y="297.00" text-anchor="end">0.913</text>
+<path d="M 510 238.75 H 840" stroke="#dce1e5"/>
+<text x="502" y="242.75" text-anchor="end">1.14</text>
+<path d="M 510 184.50 H 840" stroke="#dce1e5"/>
+<text x="502" y="188.50" text-anchor="end">1.36</text>
+<path d="M 510 130.25 H 840" stroke="#dce1e5"/>
+<text x="502" y="134.25" text-anchor="end">1.59</text>
+<path d="M 510 76.00 H 840" stroke="#dce1e5"/>
+<text x="502" y="80.00" text-anchor="end">1.81</text>
+<path d="M 510 272.00 H 840" stroke="#606873" stroke-dasharray="4 4"/>
+<text x="540.00" y="314" text-anchor="middle">1</text>
+<text x="675.00" y="314" text-anchor="middle">4</text>
+<text x="810.00" y="314" text-anchor="middle">8</text>
+<text x="675.0" y="334" text-anchor="middle">Concurrencia</text>
+<path d="M 536.00 97.00 L 671.00 155.13" stroke="#2166ac"/>
+<path d="M 671.00 155.13 L 806.00 211.42" stroke="#2166ac"/>
+<circle cx="536.00" cy="97.00" r="4" fill="#2166ac"><title>Bloque 1 · C1 · 1.72663</title></circle>
+<circle cx="671.00" cy="155.13" r="4" fill="#2166ac"><title>Bloque 1 · C4 · 1.48528</title></circle>
+<circle cx="806.00" cy="211.42" r="4" fill="#2166ac"><title>Bloque 1 · C8 · 1.25155</title></circle>
+<path d="M 540.00 115.46 L 675.00 191.72" stroke="#a04b0e"/>
+<path d="M 675.00 191.72 L 810.00 241.09" stroke="#a04b0e"/>
+<circle cx="540.00" cy="115.46" r="4" fill="#a04b0e"><title>Bloque 2 · C1 · 1.64999</title></circle>
+<circle cx="675.00" cy="191.72" r="4" fill="#a04b0e"><title>Bloque 2 · C4 · 1.33336</title></circle>
+<circle cx="810.00" cy="241.09" r="4" fill="#a04b0e"><title>Bloque 2 · C8 · 1.12836</title></circle>
+<path d="M 544.00 113.81 L 679.00 181.59" stroke="#1b7769"/>
+<path d="M 679.00 181.59 L 814.00 233.26" stroke="#1b7769"/>
+<circle cx="544.00" cy="113.81" r="4" fill="#1b7769"><title>Bloque 3 · C1 · 1.65682</title></circle>
+<circle cx="679.00" cy="181.59" r="4" fill="#1b7769"><title>Bloque 3 · C4 · 1.3754</title></circle>
+<circle cx="814.00" cy="233.26" r="4" fill="#1b7769"><title>Bloque 3 · C8 · 1.16087</title></circle>
+<circle cx="223" cy="362" r="4" fill="#2166ac"/>
+<text x="234" y="367">Bloque 1</text>
+<circle cx="388" cy="362" r="4" fill="#a04b0e"/>
+<text x="399" y="367">Bloque 2</text>
+<circle cx="553" cy="362" r="4" fill="#1b7769"/>
+<text x="564" y="367">Bloque 3</text>
+</g>
+</svg>
